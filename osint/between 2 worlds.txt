@@ -1,0 +1,16 @@
+A cosmonaut launched to an orbital station in the late 20th century as a citizen of a nation that no longer exists. Stranded by circumstances beyond his control, his mission stretched far longer than planned, as the means to bring him home fell apart below.
+When he finally returned after a period, he descended into a different world—landing in a newly independent country, where even his hometown bore a new name and the money he once used had lost all meaning.
+In time, he would help turn former competition into collaboration, becoming one of the first to take part in a new era of shared human presence in space.
+
+flag format :
+Securinets{surname_yearoflaunch_yearofreturn_station_newcity_oldnation_newnation_landingcountry}
+
+
+
+
+correct flag : 
+Securinets{Krikalev_1991_1992_Mir_SaintPetersburg_SovietUnion_Russia_Kazakhstan}
+
+
+
+https://www.facebook.com/100061515497547/posts/le-dernier-citoyen-de-lunion-sovi%C3%A9tiqueil-sappelait-sergue%C3%AF-krikalev-et-lorsquil/1358272809566556/

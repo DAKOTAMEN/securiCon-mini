@@ -1,0 +1,27 @@
+🟢 TASK 1 — Event Trigger Reconstruction
+Description
+
+Reconstruct the initial escalation event without relying on a single source.
+Using early reports, archived media, and official statements, identify the coordinated incident that triggered a large-scale security response in northern Rakhine State.
+
+
+Flag Format
+Securinets{Actor_eventstate_yyyy-mm-dd}
+
+actor :
+Correct Flag
+Securinets{ARSA_Rakhine_2017-08-25}
+
+
+TASK 2 — Displacement Pattern Analysis
+Description
+
+In the aftermath of the security operations, a significant civilian population movement took place, characterized by a rapid and forced exodus from affected areas. Displaced individuals fled across an international border seeking safety in a neighboring country.
+The movement was notable for its sudden onset, large scale, and cross-border nature, resulting in a major humanitarian situation concentrated in border regions.
+
+PrimaryDirection : place_to_place||scale:nbre
+Flag Format
+Securinets{Scale_PrimaryDirection}
+
+✅ Correct Flag
+Securinets{700k_Myanmar_to_Bangladesh}
